@@ -1,0 +1,32 @@
+# Secrets — never commit
+.env
+.env.*
+penv
+aenv.rtf
+env_*
+*.pem
+*.key
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.toc
+*.xdv
+
+# OS / editor junk
+.DS_Store
+*:Zone.Identifier
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

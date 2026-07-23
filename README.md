@@ -43,13 +43,3 @@ This project uses dual licensing:
 ## Acknowledgments
 
 This system is built and operated on top of the open-source project [Dify](https://github.com/langgenius/dify), which is licensed under the Apache License 2.0. We gratefully acknowledge the contributions of the original Dify author team.
-
-## Pre-Release To-Do
-
-- [ ] Decide whether/when to add the thesis document back
-- [ ] Decide whether/when to add the golden dataset back
-- [ ] Rotate all plaintext credentials (including a Google API key hardcoded in source code)
-- [ ] Confirm the production Dify deployment does not still use the official default passwords/keys shown in `docker-compose.yaml`
-- [ ] Confirm whether it's acceptable for the "real-time information query example" screenshot to retain the library director's real name
-- [ ] Assess whether/how to publish the two additional Dify variants ("for web" and "for standalone")
-- [ ] Run one more full-text grep scan before `git add` to confirm no residual sensitive strings
