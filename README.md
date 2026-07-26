@@ -31,7 +31,11 @@ The screenshots below come from the live test kiosk at NCKU Library and the Dify
 | [`data/`](data/README.md) | RAGAS evaluation data, de-identified survey responses |
 | [`ragas_evaluation/`](ragas_evaluation/README.md) | RAGAS evaluation pipeline code (Stage 1 generation + Stage 2 evaluation, Gemini and OpenAI judges) |
 
-**`paper/` (the thesis document) and `data/golden_dataset/` (the golden dataset) are not published in this release** — the original files remain on the author's local machine.
+**`paper/` (the thesis document) is not published in this release** — the original files remain on the author's local machine. **The full golden dataset (`data/golden_dataset/`) is likewise not part of the open release**, but is available to researchers with a documented academic-research purpose on request, under institutional review — see [Data Availability](data/README.md#data-availability-golden-dataset) in `data/`.
+
+## Further Reading
+
+- [Why GitHub?](docs/why_github.md) — a short primer on the main benefits of using GitHub
 
 ## License
 
@@ -43,3 +47,5 @@ This project uses dual licensing:
 ## Acknowledgments
 
 This system is built and operated on top of the open-source project [Dify](https://github.com/langgenius/dify), which is licensed under the Apache License 2.0. We gratefully acknowledge the contributions of the original Dify author team.
+
+

@@ -31,7 +31,11 @@
 | [`data/`](data/README.zh-TW.md) | RAGAS 評估數據、去識別化問卷回覆 |
 | [`ragas_evaluation/`](ragas_evaluation/README.zh-TW.md) | RAGAS 評估管線程式碼（Stage 1 生成 + Stage 2 評估，Gemini／OpenAI 兩種評審） |
 
-**`paper/`（論文本體）與 `data/golden_dataset/`（黃金資料集）本次不公開**，原始檔案保留在作者本機。
+**`paper/`（論文本體）本次不公開**，原始檔案保留在作者本機。**完整的黃金資料集（`data/golden_dataset/`）同樣不在本次開源範圍內**，但具明確學術研究目的之研究者可依機構審查程序申請取用——詳見 `data/` 的 [資料取用說明](data/README.zh-TW.md#資料取用黃金資料集)。
+
+## 延伸閱讀
+
+- [為什麼使用 GitHub？](docs/why_github.zh-TW.md) — 簡介使用 GitHub 的主要好處
 
 ## 授權
 
@@ -43,3 +47,5 @@
 ## 致謝
 
 本系統基於開源專案 [Dify](https://github.com/langgenius/dify) 進行建置與營運。Dify 專案採用 Apache License 2.0 授權。我們在此感謝原作者團隊的貢獻。
+
+
